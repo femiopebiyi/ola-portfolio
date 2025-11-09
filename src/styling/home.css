@@ -1,0 +1,357 @@
+.home {
+  /* border: 1px solid blue; */
+  margin-top: 5em;
+  padding: 0 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.home p {
+  /* Hi I am */
+
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 29px;
+  /* identical to box height */
+  letter-spacing: 0.03em;
+
+  /* Foundation /White/Dark :active */
+  color: #707070;
+}
+
+.home strong {
+  /* Mahmood Fazile */
+
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 34px;
+  /* identical to box height */
+  letter-spacing: 0.03em;
+
+  /* Foundation /White/Dark :hover */
+  color: #959595;
+
+  /* Inside auto layout */
+}
+
+.home h1 {
+  /* UI/UX designer */
+
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 70px;
+  line-height: 84px;
+  /* identical to box height */
+  letter-spacing: 0.03em;
+
+  background: linear-gradient(
+    90.48deg,
+    #984300 0.34%,
+    #fd6f00 42.06%,
+    #ca5900 90.34%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-top: 0.35em;
+}
+
+div.socials {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  margin-top: 1em;
+  /* border: 1px solid white; */
+}
+.socials img {
+  padding: 0.5em;
+  border: 0.7px solid #575757;
+  border-radius: 50%;
+}
+
+div.buttons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 2.2em;
+}
+
+div.buttons > *:first-child {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 40px;
+  gap: 10px;
+  color: #ffffff;
+
+  border: none;
+  outline: none;
+
+  background: linear-gradient(94.36deg, #fd6f00 3.1%, #e46400 94.54%);
+  border-radius: 8px;
+  font-family: "Lato";
+  font-weight: 700;
+  font-style: bold;
+  font-size: 1rem;
+  text-transform: capitalize;
+}
+
+div.buttons > *:last-child {
+  /* Frame 4 */
+
+  box-sizing: border-box;
+
+  /* Auto layout */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 40px;
+  gap: 10px;
+
+  background-color: transparent;
+
+  /* Foundation /White/Dark :hover */
+  border: 2px solid #959595;
+  border-radius: 8px;
+
+  /* Inside auto layout */
+
+  color: #959595;
+}
+
+.misc {
+  display: flex;
+  align-items: center;
+  margin-top: 2em;
+
+  gap: 20px;
+  width: fit-content;
+  padding: 20px;
+
+  /* Frame 8 */
+
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 8px;
+}
+
+.projects {
+  border-right: 1px solid #959595;
+  border-left: #959595 1px solid;
+  padding: 0 30px;
+}
+
+.misc h2 {
+  /* 5+ */
+
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 29px;
+  /* identical to box height */
+  text-align: justify;
+  letter-spacing: 0.03em;
+
+  color: #fd6f00;
+}
+
+.misc p {
+  /* Projects Completed */
+  /* Happy Clients */
+
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  /* identical to box height */
+  text-align: justify;
+  letter-spacing: 0.03em;
+
+  /* Foundation /White/Normal :hover */
+  color: #dfdfdf;
+  margin-top: 1em;
+}
+
+.home-right {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Circle background */
+.home-right .circle {
+  width: 380px;
+  height: 380px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 50%;
+}
+
+/* Image peeking over circle */
+.home-right .profile-img {
+  position: absolute;
+  top: -60px; /* how much it peeks out */
+  width: 320px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+/* Optional drop shadow for pop effect */
+.home-right .profile-img {
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.6));
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .home {
+    padding: 0 40px;
+  }
+
+  .home h1 {
+    font-size: 56px;
+    line-height: 68px;
+  }
+
+  .home-right .circle {
+    width: 320px;
+    height: 320px;
+  }
+
+  .home-right .profile-img {
+    width: 280px;
+    top: -50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column-reverse;
+    padding: 0 20px;
+    margin-top: 3em;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .home-right {
+    margin: 0 auto;
+  }
+
+  .home-right .circle {
+    width: 280px;
+    height: 280px;
+  }
+
+  .home-right .profile-img {
+    width: 240px;
+    top: -40px;
+  }
+
+  .home h1 {
+    font-size: 42px;
+    line-height: 52px;
+  }
+
+  .home p {
+    font-size: 20px;
+  }
+
+  .home strong {
+    font-size: 24px;
+  }
+
+  div.socials {
+    justify-content: center;
+  }
+
+  div.buttons {
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  div.buttons > * {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .misc {
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    padding: 15px;
+  }
+
+  .projects {
+    border-right: 1px solid #959595;
+    border-left: 1px solid #959595;
+    border-top: none;
+    border-bottom: none;
+    padding: 0 15px;
+    width: auto;
+    text-align: center;
+  }
+
+  .misc > div {
+    width: auto;
+    text-align: center;
+  }
+
+  .misc h2 {
+    font-size: 20px;
+  }
+
+  .misc p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home {
+    margin-top: 2em;
+  }
+
+  .home h1 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .home p {
+    font-size: 18px;
+  }
+
+  .home strong {
+    font-size: 20px;
+  }
+
+  .home-right .circle {
+    width: 240px;
+    height: 240px;
+  }
+
+  .home-right .profile-img {
+    width: 200px;
+    top: -35px;
+  }
+
+  div.buttons > *:first-child,
+  div.buttons > *:last-child {
+    padding: 10px 30px;
+    font-size: 14px;
+  }
+
+  .socials img {
+    width: 35px;
+    height: 35px;
+  }
+}

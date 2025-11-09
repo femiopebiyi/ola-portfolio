@@ -1,0 +1,212 @@
+.about {
+  /* border: 1px solid purple; */
+}
+.about h1 {
+  margin-top: 3em;
+
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  /* identical to box height */
+  text-align: center;
+  letter-spacing: 0.03em;
+
+  /* Foundation /White/Light */
+  color: #fefefe;
+
+  /* Inside auto layout */
+}
+
+.first-p {
+  margin-top: 1em;
+  text-align: center;
+
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 160%;
+  /* identical to box height, or 32px */
+
+  letter-spacing: 0.03em;
+
+  /* Foundation /White/Dark :active */
+  color: #707070;
+}
+
+.about-main {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 9em;
+  padding: 0 60px;
+}
+
+.about-left {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 49%;
+}
+
+.about-right {
+  width: 49%;
+}
+
+.about-left .circle {
+  width: 380px;
+  height: 380px;
+  background: rgba(255, 255, 255, 0.04);
+  border-top-left-radius: 300px;
+  border-top-right-radius: 300px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.about-left .profile-img {
+  position: absolute;
+  top: -80px; /* how much it peeks out */
+  width: 320px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.about-left .profile-img {
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.6));
+}
+
+.about-right p {
+  text-align: justify;
+  width: 65%;
+
+  color: #959595;
+}
+
+.download {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 40px;
+  gap: 10px;
+  color: #ffffff;
+
+  border: none;
+  outline: none;
+
+  background: linear-gradient(94.36deg, #fd6f00 3.1%, #e46400 94.54%);
+  border-radius: 8px;
+  font-family: "Lato";
+  font-weight: 700;
+  font-style: bold;
+  font-size: 1rem;
+  text-transform: capitalize;
+  margin-top: 1.5em;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .about-main {
+    padding: 0 40px;
+    margin-top: 6em;
+  }
+
+  .about-left .circle {
+    width: 320px;
+    height: 320px;
+  }
+
+  .about-left .profile-img {
+    width: 280px;
+    top: -60px;
+  }
+
+  .about-right p {
+    width: 80%;
+  }
+}
+
+@media (max-width: 768px) {
+  .about h1 {
+    font-size: 32px;
+    line-height: 40px;
+    margin-top: 2em;
+  }
+
+  .first-p {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+
+  .about-main {
+    flex-direction: column;
+    padding: 0 20px;
+    margin-top: 4em;
+    gap: 40px;
+  }
+
+  .about-left,
+  .about-right {
+    width: 100%;
+  }
+
+  .about-left {
+    order: 1;
+  }
+
+  .about-right {
+    order: 2;
+  }
+
+  .about-left .circle {
+    width: 280px;
+    height: 280px;
+  }
+
+  .about-left .profile-img {
+    width: 240px;
+    top: -50px;
+  }
+
+  .about-right p {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .download {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .about h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .first-p {
+    font-size: 16px;
+  }
+
+  .about-left .circle {
+    width: 240px;
+    height: 240px;
+  }
+
+  .about-left .profile-img {
+    width: 200px;
+    top: -40px;
+  }
+
+  .about-right p {
+    font-size: 15px;
+  }
+
+  .download {
+    padding: 10px 30px;
+    font-size: 14px;
+  }
+}

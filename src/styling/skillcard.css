@@ -1,0 +1,126 @@
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.progress-ring {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-ring svg {
+  transform: rotate(-90deg);
+  position: absolute;
+}
+
+.progress-ring-circle-bg {
+  fill: none;
+  stroke: #333;
+  stroke-width: 8;
+}
+
+.progress-ring-circle {
+  fill: none;
+  stroke: #ff6b35; /* Orange color */
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.skill-icon {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: #1a1a1a;
+  border-radius: 50%;
+}
+
+.skill-icon img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.skill-percentage {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff6b35;
+  margin: 5px 0;
+}
+
+.skill-name {
+  color: #999;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .progress-ring {
+    width: 100px;
+    height: 100px;
+  }
+
+  .progress-ring svg {
+    width: 100px;
+    height: 100px;
+  }
+
+  .skill-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .skill-icon img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .skill-percentage {
+    font-size: 14px;
+  }
+
+  .skill-name {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .progress-ring {
+    width: 90px;
+    height: 90px;
+  }
+
+  .progress-ring svg {
+    width: 90px;
+    height: 90px;
+  }
+
+  .skill-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .skill-icon img {
+    width: 25px;
+    height: 25px;
+  }
+
+  .skill-percentage {
+    font-size: 13px;
+  }
+
+  .skill-name {
+    font-size: 12px;
+  }
+}
